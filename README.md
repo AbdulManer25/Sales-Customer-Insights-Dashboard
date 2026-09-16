@@ -20,7 +20,7 @@ An interactive Power BI dashboard project for analyzing sales, profit, customer 
 - Power Query
 - DAX
 - Excel / CSV
-
+  
 ---
 
 ## 📷 Dashboard Preview
@@ -28,9 +28,6 @@ An interactive Power BI dashboard project for analyzing sales, profit, customer 
 <img width="1369" height="766" alt="image" src="https://github.com/user-attachments/assets/87f30f92-9299-4e38-8779-86071b75c497" />
 <img width="1372" height="770" alt="image" src="https://github.com/user-attachments/assets/328aa29c-0308-4995-96ec-f47200d9247a" />
 
-
-```md
-![Dashboard](images/dashboard.png)
 ```
 
 ---
